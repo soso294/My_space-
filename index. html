@@ -273,5 +273,1212 @@
 
     .section-title-display {
       font-family: var(--font-display);
-      font-size: 23
-<\html>. 
+      font-size: 23px;
+      color: var(--cream);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .module-tile {
+      background: rgba(58, 16, 14, 0.72);
+      border: 1px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 15px 14px;
+      text-align: left;
+      color: var(--cream);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    [dir="rtl"] .module-tile {
+      text-align: right;
+    }
+
+    .module-tile:hover {
+      background: rgba(82, 24, 21, 0.85);
+    }
+
+    .module-tile:active {
+      transform: scale(0.98);
+    }
+
+    .module-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
+
+    .module-name {
+      font-family: var(--font-display);
+      font-size: 17px;
+      color: var(--cream);
+    }
+
+    .module-desc {
+      font-size: 12px;
+      color: var(--cream-muted);
+      line-height: 1.4;
+    }
+
+    /* Inputs & Buttons */
+    .textarea, .input, .select {
+      width: 100%;
+      background: rgba(18, 6, 4, 0.72);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 12px 14px;
+      color: var(--cream);
+      font-family: var(--font-body);
+      font-size: 14px;
+      outline: none;
+      margin-top: 10px;
+    }
+
+    .textarea:focus, .input:focus, .select:focus {
+      border-color: var(--accent-warm);
+    }
+
+    .btn-primary {
+      background: var(--accent-warm);
+      color: #1A0706;
+      border: none;
+      border-radius: 999px;
+      padding: 11px 20px;
+      font-family: var(--font-display);
+      font-size: 15px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-secondary {
+      background: var(--card-burgundy);
+      color: var(--cream);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 9px 15px;
+      font-family: var(--font-body);
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-danger {
+      background: rgba(140, 32, 32, 0.35);
+      color: #FFD2CC;
+      border: 1px solid rgba(255, 160, 150, 0.25);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-family: var(--font-body);
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .row-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Subpage Header & Pills */
+    .sub-hero {
+      background: rgba(58, 16, 14, 0.75);
+      border: 1px solid var(--border-soft);
+      border-radius: 22px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+
+    .sub-hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .pill-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+    }
+
+    .pill {
+      background: var(--card-burgundy);
+      color: var(--cream-muted);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .pill.active {
+      background: var(--accent-rose);
+      color: var(--cream);
+      border-color: rgba(243, 213, 192, 0.35);
+    }
+
+    .item-card {
+      background: rgba(46, 13, 11, 0.78);
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--cream);
+    }
+
+    .item-meta {
+      font-size: 12px;
+      color: var(--accent-warm);
+      margin-top: 3px;
+    }
+
+    .item-body {
+      font-size: 13px;
+      color: var(--cream-muted);
+      margin-top: 8px;
+      line-height: 1.5;
+      white-space: pre-wrap;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 18px;
+      color: var(--cream-muted);
+    }
+
+    .empty-icon {
+      font-size: 34px;
+      margin-bottom: 10px;
+      opacity: 0.85;
+    }
+
+    .empty-link-btn {
+      background: none;
+      border: none;
+      color: var(--accent-warm);
+      font-family: var(--font-display);
+      font-size: 16px;
+      margin-top: 10px;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Modal Form */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 2, 2, 0.78);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 440px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #240908;
+      border: 1px solid rgba(243, 213, 192, 0.22);
+      border-radius: 22px;
+      padding: 20px;
+    }
+
+    /* Bottom Nav */
+    .bottom-nav {
+      position: fixed;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 452px;
+      background: rgba(48, 13, 11, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 6px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      z-index: 40;
+    }
+
+    .nav-btn {
+      background: transparent;
+      border: none;
+      border-radius: 999px;
+      padding: 9px 6px;
+      color: var(--cream-muted);
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .nav-btn span {
+      font-size: 10px;
+      font-family: var(--font-body);
+    }
+
+    .nav-btn.active {
+      background: var(--accent-rose);
+      color: var(--cream);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-80px);
+      background: #4A1715;
+      color: var(--cream);
+      border: 1px solid rgba(243, 213, 192, 0.28);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      z-index: 120;
+      transition: transform 0.25s ease;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .stat-box {
+      background: rgba(20, 6, 5, 0.55);
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      padding: 14px;
+    }
+
+    .stat-val {
+      font-family: var(--font-display);
+      font-size: 26px;
+      color: var(--accent-warm);
+    }
+  </style>
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+
+  <!-- Splash Screen -->
+  <div id="splash-screen">
+    <div class="splash-ring">
+      <div class="splash-box">S</div>
+    </div>
+    <div class="splash-title">Space</div>
+    <button class="splash-btn" onclick="enterApp()">Enter My Space →</button>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="top-bar">
+      <div class="brand-title" onclick="navigate('home')" style="cursor:pointer;">
+        <span>My Space</span>
+        <span class="star-icon">✦</span>
+      </div>
+      <button class="icon-circle-btn" title="Settings" onclick="navigate('profile')">⚙</button>
+    </header>
+
+    <!-- HOME VIEW -->
+    <section id="view-home" class="view active">
+      <!-- Day Streak Card -->
+      <div class="card">
+        <div class="streak-card">
+          <div>
+            <div class="streak-heading">
+              <span>Day Streak</span>
+              <span class="streak-sub-tag">Lala</span>
+            </div>
+            <p class="muted-text">A little progress, each day.</p>
+          </div>
+          <div class="streak-count-box">
+            <div id="home-streak-num" class="streak-num">0</div>
+            <div id="home-streak-unit" class="streak-unit">days</div>
+          </div>
+        </div>
+        <div id="week-circles" class="week-row"></div>
+      </div>
+
+      <!-- Wake Up Streak Card -->
+      <div class="card">
+        <div class="streak-card">
+          <div>
+            <div class="streak-heading">
+              <span>Wake Up Streak</span>
+              <span class="streak-sub-tag">☀</span>
+            </div>
+            <p id="wakeup-target-label" class="muted-text">Target: 07:00</p>
+            <p id="wakeup-today-label" class="muted-text">Today: Not logged yet</p>
+          </div>
+          <div class="streak-count-box">
+            <div id="wakeup-streak-num" class="streak-num">0</div>
+            <div class="streak-unit">days</div>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button class="btn-primary" onclick="logWakeUp()">☀ I Woke Up</button>
+          <button class="btn-secondary" onclick="navigate('profile')">Set Target</button>
+        </div>
+      </div>
+
+      <!-- Your Space 2x2 Grid -->
+      <div class="section-header-row">
+        <div class="section-title-display">Your space</div>
+        <span class="star-icon">☆</span>
+      </div>
+
+      <div class="grid-2">
+        <button class="module-tile" onclick="navigate('books')">
+          <div class="module-top">
+            <span style="font-size:18px;">📖</span>
+            <span>›</span>
+          </div>
+          <div class="module-name">Books</div>
+          <div class="module-desc">Reading notes and quotes</div>
+        </button>
+
+        <button class="module-tile" onclick="navigate('languages')">
+          <div class="module-top">
+            <span style="font-size:18px;">文A</span>
+            <span>›</span>
+          </div>
+          <div class="module-name">Languages</div>
+          <div class="module-desc">Words and daily practice</div>
+        </button>
+
+        <button class="module-tile" onclick="navigate('knowledge')">
+          <div class="module-top">
+            <span style="font-size:18px;">✦</span>
+            <span>›</span>
+          </div>
+          <div class="module-name">Knowledge</div>
+          <div class="module-desc">Ideas worth keeping</div>
+        </button>
+
+        <button class="module-tile" onclick="navigate('learning')">
+          <div class="module-top">
+            <span style="font-size:18px;">🎓</span>
+            <span>›</span>
+          </div>
+          <div class="module-name">Learning</div>
+          <div class="module-desc">Courses and new skills</div>
+        </button>
+      </div>
+
+      <!-- Today's Note -->
+      <div class="card">
+        <div class="section-header-row" style="margin:0 0 4px;">
+          <div class="section-title-display">Today's Note</div>
+          <span>✎</span>
+        </div>
+        <p class="muted-text">A private place for today's thoughts.</p>
+        <textarea id="today-note-input" class="textarea" rows="3" placeholder="What is on your mind today?"></textarea>
+        <div class="row-actions">
+          <button class="btn-danger" onclick="clearTodayNote()">Delete</button>
+          <button class="btn-primary" onclick="saveTodayNote()">Save note →</button>
+        </div>
+        <div id="saved-notes-list" style="margin-top:14px;"></div>
+      </div>
+    </section>
+
+    <!-- BOOKS VIEW -->
+    <section id="view-books" class="view">
+      <div class="sub-hero">
+        <p class="muted-text" style="text-transform:uppercase;letter-spacing:1px;font-size:11px;">A quiet shelf for your growth</p>
+        <div class="sub-hero-top" style="margin-top:4px;">
+          <div class="brand-title" style="font-size:28px;">Books</div>
+          <button class="icon-circle-btn" style="background:var(--accent-rose);" onclick="openModal('book')">+</button>
+        </div>
+        <p class="muted-text">Keep the ideas, passages and lessons you want to carry with you.</p>
+      </div>
+
+      <div class="pill-row">
+        <button class="pill active" data-filter="all" onclick="setBookFilter('all', this)">My shelf</button>
+        <button class="pill" data-filter="reading" onclick="setBookFilter('reading', this)">Reading</button>
+        <button class="pill" data-filter="finished" onclick="setBookFilter('finished', this)">Finished</button>
+        <button class="pill" data-filter="fav" onclick="setBookFilter('fav', this)">♡ Favorites</button>
+      </div>
+
+      <input id="books-search" class="input" style="margin-top:0;margin-bottom:12px;" placeholder="🔍 Search your shelf" oninput="renderBooks()" />
+      <div id="books-list"></div>
+    </section>
+
+    <!-- LANGUAGES VIEW -->
+    <section id="view-languages" class="view">
+      <div class="sub-hero">
+        <p class="muted-text" style="text-transform:uppercase;letter-spacing:1px;font-size:11px;">A place to practice</p>
+        <div class="sub-hero-top" style="margin-top:4px;">
+          <div class="brand-title" style="font-size:28px;">Languages</div>
+          <button class="icon-circle-btn" style="background:var(--accent-warm);color:#1A0706;font-weight:700;" onclick="openModal('language')">+</button>
+        </div>
+        <p class="muted-text">Keep words, rules and sentences together as you learn.</p>
+      </div>
+
+      <div class="section-header-row">
+        <div class="section-title-display">Your languages</div>
+        <span id="lang-count-badge" class="pill">0</span>
+      </div>
+
+      <input id="lang-search" class="input" style="margin-top:0;margin-bottom:12px;" placeholder="🔍 Search words or languages" oninput="renderLanguages()" />
+      <div id="languages-list"></div>
+    </section>
+
+    <!-- KNOWLEDGE VIEW -->
+    <section id="view-knowledge" class="view">
+      <div class="sub-hero">
+        <div class="sub-hero-top">
+          <span class="muted-text" style="font-size:11px;letter-spacing:1px;">✦ YOUR PRIVATE LIBRARY</span>
+          <button class="btn-primary" style="padding:8px 14px;font-size:13px;" onclick="openModal('knowledge')">+ Add note</button>
+        </div>
+        <div class="brand-title" style="font-size:28px;margin-top:8px;">Knowledge</div>
+        <p class="muted-text">Keep useful ideas, facts and research close at hand.</p>
+      </div>
+
+      <div class="section-header-row">
+        <div class="section-title-display" style="font-size:19px;">Subjects</div>
+      </div>
+      <div id="knowledge-subjects" class="pill-row"></div>
+
+      <input id="knowledge-search" class="input" style="margin-top:0;margin-bottom:12px;" placeholder="🔍 Search your knowledge" oninput="renderKnowledge()" />
+      <div id="knowledge-list"></div>
+    </section>
+
+    <!-- LEARNING VIEW -->
+    <section id="view-learning" class="view">
+      <div class="sub-hero">
+        <div class="sub-hero-top">
+          <p class="muted-text" style="font-size:12px;">A little progress, every day</p>
+          <span id="learning-badge" class="pill">✦ 0 courses</span>
+        </div>
+        <div class="brand-title" style="font-size:28px;margin-top:4px;">Learning</div>
+      </div>
+
+      <div class="card">
+        <div class="muted-text" style="letter-spacing:1px;font-size:11px;">▤ LEARNING LOG</div>
+        <div id="learning-total-num" class="streak-num" style="margin-top:8px;">0</div>
+        <p class="muted-text">entries saved</p>
+      </div>
+
+      <div class="pill-row">
+        <button class="pill active" data-ltype="Courses" onclick="setLearningType('Courses', this)">Courses</button>
+        <button class="pill" data-ltype="Skills" onclick="setLearningType('Skills', this)">Skills</button>
+        <button class="pill" data-ltype="Lessons" onclick="setLearningType('Lessons', this)">Lessons</button>
+      </div>
+
+      <div class="sub-hero-top" style="margin-bottom:10px;">
+        <div>
+          <div id="learning-sub-title" class="section-title-display">Courses</div>
+          <p class="muted-text">Keep your learning notes in one quiet place</p>
+        </div>
+        <button class="btn-primary" style="padding:8px 14px;font-size:13px;" onclick="openModal('learning')">+ Add</button>
+      </div>
+
+      <div id="learning-list"></div>
+    </section>
+
+    <!-- PROGRESS VIEW -->
+    <section id="view-progress" class="view">
+      <div class="card">
+        <div class="section-title-display">Progress Dashboard</div>
+        <p class="muted-text">Real counts saved in your browser storage.</p>
+        <div class="stat-grid" style="margin-top:14px;">
+          <div class="stat-box">
+            <div class="muted-text">Day Streak</div>
+            <div id="prog-streak" class="stat-val">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="muted-text">Wake Up Streak</div>
+            <div id="prog-wakeup" class="stat-val">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="muted-text">Books</div>
+            <div id="prog-books" class="stat-val">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="muted-text">Languages & Notes</div>
+            <div id="prog-lang-know" class="stat-val">0</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAVORITES VIEW -->
+    <section id="view-favorites" class="view">
+      <div class="card">
+        <div class="section-title-display">Favorites</div>
+        <p class="muted-text">Items you starred or hearted across your space.</p>
+      </div>
+      <div id="favorites-list"></div>
+    </section>
+
+    <!-- PROFILE & SETTINGS VIEW -->
+    <section id="view-profile" class="view">
+      <div class="card">
+        <div class="section-title-display">Profile & Settings</div>
+        <label class="muted-text" style="display:block;margin-top:12px;">Display Name</label>
+        <input id="pref-name" class="input" style="margin-top:6px;" />
+
+        <label class="muted-text" style="display:block;margin-top:12px;">Wake Up Target Time (24h)</label>
+        <input id="pref-wakeup" type="time" class="input" style="margin-top:6px;" />
+
+        <label class="muted-text" style="display:block;margin-top:12px;">Direction / Language</label>
+        <select id="pref-dir" class="select" style="margin-top:6px;">
+          <option value="ltr">English / LTR</option>
+          <option value="rtl">العربية / RTL</option>
+        </select>
+
+        <div class="row-actions" style="margin-top:16px;">
+          <button class="btn-primary" onclick="saveSettings()">Save Settings</button>
+          <button class="btn-secondary" onclick="exportData()">Export JSON</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title-display" style="font-size:18px;">Data Management</div>
+        <p class="muted-text">Stored locally in your browser (localStorage). No external server.</p>
+        <div class="row-actions">
+          <button class="btn-danger" onclick="resetAllData()">Reset All Data</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-nav="home" onclick="navigate('home')">🏠<span>Home</span></button>
+      <button class="nav-btn" data-nav="progress" onclick="navigate('progress')">📊<span>Progress</span></button>
+      <button class="nav-btn" data-nav="favorites" onclick="navigate('favorites')">♡<span>Favorites</span></button>
+      <button class="nav-btn" data-nav="profile" onclick="navigate('profile')">👤<span>Profile</span></button>
+    </nav>
+  </div>
+
+  <!-- Modal for Adding Entries -->
+  <div id="modal" class="modal-backdrop" onclick="if(event.target===this)closeModal()">
+    <div id="modal-content" class="modal-box"></div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'my_space_data_v1';
+
+    function todayKey(offsetDays = 0) {
+      const d = new Date();
+      d.setDate(d.getDate() + offsetDays);
+      return d.toISOString().slice(0, 10);
+    }
+
+    const defaultState = {
+      profile: { name: 'Lala', wakeupTarget: '07:00', dir: 'ltr' },
+      activityDates: [], // YYYY-MM-DD when new items are added
+      wakeupLogs: {},    // { 'YYYY-MM-DD': { time: '06:45', success: true } }
+      notes: [],         // { id, date, text }
+      books: [],         // { id, title, author, status, notes, fav }
+      languages: [],     // { id, lang, word, meaning, note, fav }
+      knowledge: [],     // { id, title, subject, content, fav }
+      learning: []       // { id, type, title, source, notes, fav }
+    };
+
+    let state = loadState();
+    let bookFilter = 'all';
+    let knowledgeSubject = 'All entries';
+    let learningType = 'Courses';
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(defaultState);
+        return { ...structuredClone(defaultState), ...JSON.parse(raw) };
+      } catch {
+        return structuredClone(defaultState);
+      }
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      renderAll();
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function enterApp() {
+      document.getElementById('splash-screen').classList.add('hidden');
+    }
+
+    // Auto-close splash after 1.3s so preview feels quick
+    setTimeout(() => {
+      const s = document.getElementById('splash-screen');
+      if (s) s.classList.add('hidden');
+    }, 1300);
+
+    function navigate(viewName) {
+      document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+      const target = document.getElementById('view-' + viewName);
+      if (target) target.classList.add('active');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.nav === viewName);
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function recordActivity() {
+      const t = todayKey(0);
+      if (!state.activityDates.includes(t)) {
+        state.activityDates.push(t);
+      }
+    }
+
+    function calcDayStreak() {
+      const set = new Set(state.activityDates);
+      let streak = 0;
+      let offset = set.has(todayKey(0)) ? 0 : -1;
+      if (offset === -1 && !set.has(todayKey(-1))) return 0;
+
+      while (set.has(todayKey(offset))) {
+        streak++;
+        offset--;
+      }
+      return streak;
+    }
+
+    function calcWakeUpStreak() {
+      let streak = 0;
+      let offset = 0;
+      if (!state.wakeupLogs[todayKey(0)]?.success) offset = -1;
+
+      while (state.wakeupLogs[todayKey(offset)]?.success) {
+        streak++;
+        offset--;
+      }
+      return streak;
+    }
+
+    function logWakeUp() {
+      const t = todayKey(0);
+      if (state.wakeupLogs[t]) {
+        showToast('Already logged for today');
+        return;
+      }
+      const now = new Date();
+      const hh = String(now.getHours()).padStart(2, '0');
+      const mm = String(now.getMinutes()).padStart(2, '0');
+      const currentTime = `${hh}:${mm}`;
+      const target = state.profile.wakeupTarget || '07:00';
+      const success = currentTime <= target;
+
+      state.wakeupLogs[t] = { time: currentTime, success };
+      saveState();
+      showToast(success ? `Logged at ${currentTime} (On time!)` : `Logged at ${currentTime} (After target)`);
+    }
+
+    function saveTodayNote() {
+      const txt = document.getElementById('today-note-input').value.trim();
+      if (!txt) {
+        showToast('Write a note first');
+        return;
+      }
+      state.notes.unshift({
+        id: Date.now().toString(),
+        date: todayKey(0),
+        text: txt
+      });
+      document.getElementById('today-note-input').value = '';
+      saveState();
+      showToast('Note saved');
+    }
+
+    function clearTodayNote() {
+      document.getElementById('today-note-input').value = '';
+    }
+
+    function deleteNote(id) {
+      state.notes = state.notes.filter(n => n.id !== id);
+      saveState();
+      showToast('Note deleted');
+    }
+
+    // Modals
+    function openModal(type) {
+      const box = document.getElementById('modal-content');
+      if (type === 'book') {
+        box.innerHTML = `
+          <div class="section-title-display" style="margin-bottom:10px;">Add Book</div>
+          <input id="m-title" class="input" placeholder="Book title *" />
+          <input id="m-author" class="input" placeholder="Author" />
+          <select id="m-status" class="select">
+            <option value="reading">Reading</option>
+            <option value="finished">Finished</option>
+            <option value="want">Want to read</option>
+          </select>
+          <textarea id="m-notes" class="textarea" rows="3" placeholder="Notes, summary or quote..."></textarea>
+          <div class="row-actions">
+            <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+            <button class="btn-primary" onclick="submitBook()">Save</button>
+          </div>
+        `;
+      } else if (type === 'language') {
+        box.innerHTML = `
+          <div class="section-title-display" style="margin-bottom:10px;">Add Language Entry</div>
+          <input id="m-lang" class="input" placeholder="Language (e.g. Spanish, French) *" />
+          <input id="m-word" class="input" placeholder="Word or sentence *" />
+          <input id="m-meaning" class="input" placeholder="Translation / Meaning" />
+          <textarea id="m-note" class="textarea" rows="2" placeholder="Grammar or usage note"></textarea>
+          <div class="row-actions">
+            <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+            <button class="btn-primary" onclick="submitLanguage()">Save</button>
+          </div>
+        `;
+      } else if (type === 'knowledge') {
+        box.innerHTML = `
+          <div class="section-title-display" style="margin-bottom:10px;">Add Knowledge Note</div>
+          <input id="m-title" class="input" placeholder="Title or idea *" />
+          <input id="m-subject" class="input" placeholder="Subject (e.g. Psychology, Tech)" value="${knowledgeSubject === 'All entries' ? '' : knowledgeSubject}" />
+          <textarea id="m-content" class="textarea" rows="4" placeholder="Details or reference..."></textarea>
+          <div class="row-actions">
+            <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+            <button class="btn-primary" onclick="submitKnowledge()">Save</button>
+          </div>
+        `;
+      } else if (type === 'learning') {
+        box.innerHTML = `
+          <div class="section-title-display" style="margin-bottom:10px;">Add ${learningType}</div>
+          <input id="m-title" class="input" placeholder="Course / Skill / Lesson name *" />
+          <input id="m-source" class="input" placeholder="Platform or source" />
+          <textarea id="m-notes" class="textarea" rows="3" placeholder="Key takeaways..."></textarea>
+          <div class="row-actions">
+            <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+            <button class="btn-primary" onclick="submitLearning()">Save</button>
+          </div>
+        `;
+      }
+      document.getElementById('modal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.remove('open');
+    }
+
+    function submitBook() {
+      const title = document.getElementById('m-title').value.trim();
+      if (!title) return showToast('Enter a book title');
+      state.books.unshift({
+        id: Date.now().toString(),
+        title,
+        author: document.getElementById('m-author').value.trim(),
+        status: document.getElementById('m-status').value,
+        notes: document.getElementById('m-notes').value.trim(),
+        fav: false
+      });
+      recordActivity();
+      closeModal();
+      saveState();
+      showToast('Book added & Day Streak updated');
+    }
+
+    function submitLanguage() {
+      const lang = document.getElementById('m-lang').value.trim();
+      const word = document.getElementById('m-word').value.trim();
+      if (!lang || !word) return showToast('Enter language and word');
+      state.languages.unshift({
+        id: Date.now().toString(),
+        lang,
+        word,
+        meaning: document.getElementById('m-meaning').value.trim(),
+        note: document.getElementById('m-note').value.trim(),
+        fav: false
+      });
+      recordActivity();
+      closeModal();
+      saveState();
+      showToast('Language entry added');
+    }
+
+    function submitKnowledge() {
+      const title = document.getElementById('m-title').value.trim();
+      if (!title) return showToast('Enter a title');
+      state.knowledge.unshift({
+        id: Date.now().toString(),
+        title,
+        subject: document.getElementById('m-subject').value.trim() || 'General',
+        content: document.getElementById('m-content').value.trim(),
+        fav: false
+      });
+      recordActivity();
+      closeModal();
+      saveState();
+      showToast('Knowledge note saved');
+    }
+
+    function submitLearning() {
+      const title = document.getElementById('m-title').value.trim();
+      if (!title) return showToast('Enter a name');
+      state.learning.unshift({
+        id: Date.now().toString(),
+        type: learningType,
+        title,
+        source: document.getElementById('m-source').value.trim(),
+        notes: document.getElementById('m-notes').value.trim(),
+        fav: false
+      });
+      recordActivity();
+      closeModal();
+      saveState();
+      showToast('Learning item saved');
+    }
+
+    function toggleFav(collection, id) {
+      const item = state[collection].find(x => x.id === id);
+      if (item) {
+        item.fav = !item.fav;
+        saveState();
+      }
+    }
+
+    function deleteItem(collection, id) {
+      state[collection] = state[collection].filter(x => x.id !== id);
+      saveState();
+      showToast('Deleted');
+    }
+
+    function setBookFilter(f, el) {
+      bookFilter = f;
+      el.parentElement.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      el.classList.add('active');
+      renderBooks();
+    }
+
+    function setLearningType(t, el) {
+      learningType = t;
+      el.parentElement.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+      el.classList.add('active');
+      document.getElementById('learning-sub-title').textContent = t;
+      renderLearning();
+    }
+
+    // Rendering
+    function renderHome() {
+      const streak = calcDayStreak();
+      document.getElementById('home-streak-num').textContent = streak;
+      document.getElementById('home-streak-unit').textContent = streak === 1 ? 'day' : 'days';
+
+      const weekEl = document.getElementById('week-circles');
+      const actSet = new Set(state.activityDates);
+      let html = '';
+      for (let i = -6; i <= 0; i++) {
+        const key = todayKey(i);
+        const dayNum = new Date(key + 'T00:00:00').getDate();
+        const done = actSet.has(key);
+        html += `
+          <div class="day-col">
+            <div class="day-circle ${done ? 'done' : ''}">${done ? '✓' : dayNum}</div>
+            <div class="day-bar"></div>
+          </div>
+        `;
+      }
+      weekEl.innerHTML = html;
+
+      const wStreak = calcWakeUpStreak();
+      document.getElementById('wakeup-streak-num').textContent = wStreak;
+      document.getElementById('wakeup-target-label').textContent = `Target: ${state.profile.wakeupTarget || '07:00'}`;
+      const todayWake = state.wakeupLogs[todayKey(0)];
+      document.getElementById('wakeup-today-label').textContent = todayWake
+        ? `Today: ${todayWake.time} (${todayWake.success ? 'On time' : 'Late'})`
+        : 'Today: Not logged yet';
+
+      const notesEl = document.getElementById('saved-notes-list');
+      notesEl.innerHTML = state.notes.slice(0, 5).map(n => `
+        <div class="item-card">
+          <div class="item-meta">${n.date}</div>
+          <div class="item-body">${escapeHtml(n.text)}</div>
+          <div class="row-actions">
+            <span></span>
+            <button class="btn-danger" onclick="deleteNote('${n.id}')">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderBooks() {
+      const q = (document.getElementById('books-search').value || '').toLowerCase();
+      const list = state.books.filter(b => {
+        if (bookFilter === 'fav' && !b.fav) return false;
+        if (bookFilter !== 'all' && bookFilter !== 'fav' && b.status !== bookFilter) return false;
+        return !q || b.title.toLowerCase().includes(q) || (b.author || '').toLowerCase().includes(q);
+      });
+
+      const container = document.getElementById('books-list');
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">📖</div>
+            <div class="item-title" style="font-family:var(--font-display);">Your shelf is ready</div>
+            <p class="muted-text">Add a book to keep its summary and reading progress here.</p>
+            <button class="empty-link-btn" onclick="openModal('book')">Add your first book</button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list.map(b => `
+        <div class="item-card">
+          <div class="sub-hero-top">
+            <div class="item-title">${escapeHtml(b.title)}</div>
+            <button class="btn-secondary" onclick="toggleFav('books','${b.id}')">${b.fav ? '♥' : '♡'}</button>
+          </div>
+          <div class="item-meta">${escapeHtml(b.author || 'Unknown author')} · ${b.status}</div>
+          ${b.notes ? `<div class="item-body">${escapeHtml(b.notes)}</div>` : ''}
+          <div class="row-actions">
+            <span></span>
+            <button class="btn-danger" onclick="deleteItem('books','${b.id}')">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderLanguages() {
+      const q = (document.getElementById('lang-search').value || '').toLowerCase();
+      document.getElementById('lang-count-badge').textContent = state.languages.length;
+      const list = state.languages.filter(l =>
+        !q || l.lang.toLowerCase().includes(q) || l.word.toLowerCase().includes(q) || (l.meaning || '').toLowerCase().includes(q)
+      );
+
+      const container = document.getElementById('languages-list');
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">文A</div>
+            <div class="item-title" style="font-family:var(--font-display);">Your first language</div>
+            <p class="muted-text">Add a language entry to start collecting words and practice.</p>
+            <button class="empty-link-btn" onclick="openModal('language')">Add first entry</button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list.map(l => `
+        <div class="item-card">
+          <div class="sub-hero-top">
+            <div class="item-title">${escapeHtml(l.word)}</div>
+            <button class="btn-secondary" onclick="toggleFav('languages','${l.id}')">${l.fav ? '♥' : '♡'}</button>
+          </div>
+          <div class="item-meta">${escapeHtml(l.lang)}${l.meaning ? ' — ' + escapeHtml(l.meaning) : ''}</div>
+          ${l.note ? `<div class="item-body">${escapeHtml(l.note)}</div>` : ''}
+          <div class="row-actions">
+            <span></span>
+            <button class="btn-danger" onclick="deleteItem('languages','${l.id}')">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderKnowledge() {
+      const subjects = ['All entries', ...new Set(state.knowledge.map(k => k.subject || 'General'))];
+      document.getElementById('knowledge-subjects').innerHTML = subjects.map(s => `
+        <button class="pill ${knowledgeSubject === s ? 'active' : ''}" onclick="selectKnowledgeSub('${escapeJs(s)}')">${escapeHtml(s)}</button>
+      `).join('');
+
+      const q = (document.getElementById('knowledge-search').value || '').toLowerCase();
+      const list = state.knowledge.filter(k => {
+        if (knowledgeSubject !== 'All entries' && (k.subject || 'General') !== knowledgeSubject) return false;
+        return !q || k.title.toLowerCase().includes(q) || (k.content || '').toLowerCase().includes(q);
+      });
+
+      const container = document.getElementById('knowledge-list');
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">📖</div>
+            <div class="item-title" style="font-family:var(--font-display);">A space for useful ideas</div>
+            <p class="muted-text">Save a fact, a thought or a piece of research to begin.</p>
+            <button class="empty-link-btn" onclick="openModal('knowledge')">Add your first entry</button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list.map(k => `
+        <div class="item-card">
+          <div class="sub-hero-top">
+            <div class="item-title">${escapeHtml(k.title)}</div>
+            <button class="btn-secondary" onclick="toggleFav('knowledge','${k.id}')">${k.fav ? '♥' : '♡'}</button>
+          </div>
+          <div class="item-meta">${escapeHtml(k.subject || 'General')}</div>
+          ${k.content ? `<div class="item-body">${escapeHtml(k.content)}</div>` : ''}
+          <div class="row-actions">
+            <span></span>
+            <button class="btn-danger" onclick="deleteItem('knowledge','${k.id}')">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function selectKnowledgeSub(sub) {
+      knowledgeSubject = sub;
+      renderKnowledge();
+    }
+
+    function renderLearning() {
+      const coursesCount = state.learning.filter(x => x.type === 'Courses').length;
+      document.getElementById('learning-badge').textContent = `✦ ${coursesCount} courses`;
+      document.getElementById('learning-total-num').textContent = state.learning.length;
+
+      const list = state.learning.filter(x => x.type === learningType);
+      const container = document.getElementById('learning-list');
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">📖</div>
+            <div class="item-title" style="font-family:var(--font-display);">A fresh page</div>
+            <p class="muted-text">Add your first ${learningType.toLowerCase()} entry when you are ready.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = list.map(item => `
+        <div class="item-card">
+          <div class="sub-hero-top">
+            <div class="item-title">${escapeHtml(item.title)}</div>
+            <button class="btn-secondary" onclick="toggleFav('learning','${item.id}')">${item.fav ? '♥' : '♡'}</button>
+          </div>
+          ${item.source ? `<div class="item-meta">${escapeHtml(item.source)}</div>` : ''}
+          ${item.notes ? `<div class="item-body">${escapeHtml(item.notes)}</div>` : ''}
+          <div class="row-actions">
+            <span></span>
+            <button class="btn-danger" onclick="deleteItem('learning','${item.id}')">Delete</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderProgressAndFavs() {
+      document.getElementById('prog-streak').textContent = calcDayStreak();
+      document.getElementById('prog-wakeup').textContent = calcWakeUpStreak();
+      document.getElementById('prog-books').textContent = state.books.length;
+      document.getElementById('prog-lang-know').textContent = state.languages.length + state.knowledge.length + state.learning.length;
+
+      const favs = [
+        ...state.books.filter(x => x.fav).map(x => ({ ...x, col: 'books', sub: `Book · ${x.author || ''}` })),
+        ...state.languages.filter(x => x.fav).map(x => ({ ...x, col: 'languages', title: x.word, sub: `Language · ${x.lang}` })),
+        ...state.knowledge.filter(x => x.fav).map(x => ({ ...x, col: 'knowledge', sub: `Knowledge · ${x.subject || ''}` })),
+        ...state.learning.filter(x => x.fav).map(x => ({ ...x, col: 'learning', sub: `Learning · ${x.type}` }))
+      ];
+
+      const favEl = document.getElementById('favorites-list');
+      if (!favs.length) {
+        favEl.innerHTML = `<div class="empty-state"><div class="empty-icon">♡</div><p class="muted-text">No favorites yet. Tap ♡ on any item.</p></div>`;
+      } else {
+        favEl.innerHTML = favs.map(f => `
+          <div class="item-card">
+            <div class="item-title">${escapeHtml(f.title)}</div>
+            <div class="item-meta">${escapeHtml(f.sub)}</div>
+            <div class="row-actions">
+              <button class="btn-secondary" onclick="navigate('${f.col}')">Open section</button>
+              <button class="btn-danger" onclick="toggleFav('${f.col}','${f.id}')">Remove ♥</button>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderProfile() {
+      document.getElementById('pref-name').value = state.profile.name || '';
+      document.getElementById('pref-wakeup').value = state.profile.wakeupTarget || '07:00';
+      document.getElementById('pref-dir').value = state.profile.dir || 'ltr';
+      document.documentElement.dir = state.profile.dir || 'ltr';
+    }
+
+    function saveSettings() {
+      state.profile.name = document.getElementById('pref-name').value.trim() || 'Lala';
+      state.profile.wakeupTarget = document.getElementById('pref-wakeup').value || '07:00';
+      state.profile.dir = document.getElementById('pref-dir').value || 'ltr';
+      saveState();
+      showToast('Settings saved');
+    }
+
+    function exportData() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `my-space-backup-${todayKey(0)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Backup exported');
+    }
+
+    function resetAllData() {
+      if (!confirm('Delete all saved data in My Space?')) return;
+      localStorage.removeItem(STORAGE_KEY);
+      state = structuredClone(defaultState);
+      renderAll();
+      showToast('All data cleared');
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[s]));
+    }
+
+    function escapeJs(str) {
+      return String(str).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    }
+
+    function renderAll() {
+      renderHome();
+      renderBooks();
+      renderLanguages();
+      renderKnowledge();
+      renderLearning();
+      renderProgressAndFavs();
+      renderProfile();
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
